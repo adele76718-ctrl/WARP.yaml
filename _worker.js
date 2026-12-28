@@ -2611,6 +2611,7 @@ function renderLandingProxies(vpnGateNames) {
         .filter((text) => text !== "")
         .sort(compareVpnGateNames);
     const items = [JSON.stringify("🚀 节点选择")];
+    if(sorted.length)items.shift();
     for (const text of sorted) {
         items.push(JSON.stringify(text));
     }
@@ -3276,6 +3277,7 @@ function compareVpnGateNodes(a, b) {
 function selectVpnGateNodes(nodes, max) {
     const limit = max > 0 ? max : 0;
     if (!limit) return [];
+    nodes=nodes.filter((node)=>normalizeVpnGateCountryCode(node.countryShort)==="US");
     const picked = [];
     const pickedNodes = new Set();
     const covered = new Set();

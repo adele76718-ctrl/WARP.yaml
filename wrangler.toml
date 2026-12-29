@@ -1,4 +1,4 @@
-name = "warp-yaml-node"
+name = "warp-yaml"
 main = "_worker.js"
 compatibility_date = "2025-08-14"
 compatibility_flags = ["nodejs_compat"]
@@ -13,7 +13,7 @@ GO2SOCKS5 = ""
 
 [[kv_namespaces]]
 binding = "KV"
-id = "2cd17a27a3f347ce8a80d1fe4baf0fc4"
+id = "0ee8ed4826e847ea96408719cf3a331c"
 
 [observability]
 enabled = true

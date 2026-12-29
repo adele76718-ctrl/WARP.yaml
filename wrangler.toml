@@ -6,7 +6,6 @@ workers_dev = true
 
 [vars]
 URL = ""
-TOKEN = ""
 MAX_NODES = "5"
 VPNAPI = ""
 GO2SOCKS5 = ""
